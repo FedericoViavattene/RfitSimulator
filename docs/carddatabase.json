@@ -368,7 +368,7 @@
 "Get Excited!": {"champions":[],"domains":["Fury"],"energy":2,"isToken":false,"might":0,"power":1,"type":"Spell","code":"OGN-008","keywords":{"Action":true}},
 "Glasc Mixologist": {"champions":["Zaun"],"domains":["Order"],"energy":5,"isToken":false,"might":5,"power":1,"type":"Unit","code":"SFD-165"},
 "Glowstone": {"champions":[],"domains":["Order"],"energy":2,"isToken":false,"might":0,"power":0,"type":"Gear","code":"VEN-133"},
-"Gold": {"champions":[],"domains":["Colorless"],"energy":0,"isToken":true,"might":0,"power":0,"type":"Gear","code":"UNL-T05","supertype":"Token"},
+"Gold": {"champions":[],"domains":["Colorless"],"energy":0,"isToken":true,"might":0,"power":0,"type":"Gear","code":"SFD-T03","supertype":"Token"},
 "Grand Strategem": {"champions":[],"domains":["Order"],"energy":6,"isToken":false,"might":0,"power":3,"type":"Spell","code":"OGN-233","keywords":{"Action":true}},
 "Graves, Blasting Through": {"champions":["Bilgewater","Graves"],"domains":["Body"],"energy":5,"isToken":false,"might":4,"power":1,"type":"Unit","code":"RAD-085","supertype":"Champion"},
 "Gravity Field": {"champions":["Device"],"domains":["Calm"],"energy":5,"isToken":false,"might":0,"power":1,"type":"Gear","code":"RAD-062","keywords":{"Deploy":true}},
