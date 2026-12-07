@@ -307,7 +307,7 @@
 "Faithful Manufactor": {"champions":["Piltover"],"domains":["Order"],"energy":3,"isToken":false,"might":2,"power":0,"type":"Unit","code":"OGN-211"},
 "Fallen Feline": {"champions":["Cat","Piltover"],"domains":["Order"],"energy":2,"isToken":false,"might":3,"power":1,"type":"Unit","code":"VEN-132"},
 "Falling Comet": {"champions":[],"domains":["Mind"],"energy":5,"isToken":false,"might":0,"power":0,"type":"Spell","code":"OGN-085","keywords":{"Action":true}},
-"Falling Star": {"champions":[],"domains":["Fury"],"energy":2,"isToken":false,"might":0,"power":2,"type":"Spell","code":"OGN-029","ability":{"onPlay":[{"op":"damage","n":3},{"op":"damage","n":3}]}},
+"Falling Star": {"champions":[],"domains":["Fury"],"energy":2,"isToken":false,"might":0,"power":2,"type":"Spell","code":"OGN-029"},
 "Fate Weaver": {"champions":["Ionia"],"domains":["Mind"],"energy":5,"isToken":false,"might":4,"power":0,"type":"Unit","code":"UNL-064"},
 "Feral Strength": {"champions":[],"domains":["Calm"],"energy":2,"isToken":false,"might":0,"power":0,"type":"Spell","code":"SFD-034","keywords":{"Reaction":true}},
 "Ferrous Forerunner": {"champions":["Mech","Yordle","Bandle City"],"domains":["Fury"],"energy":6,"isToken":false,"might":6,"power":1,"type":"Unit","code":"SFD-021","ability":{"onDeath":[{"op":"token","might":3,"count":2}]}},
